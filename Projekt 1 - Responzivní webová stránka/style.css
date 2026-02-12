@@ -1,0 +1,452 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth; /* pro plynulé posouvání */
+  box-sizing: border-box;
+}
+
+* {
+  font-family: "Roboto", Arial, Helvetica, sans-serif;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.background-color-dark {
+  background-color: #33292a;
+}
+.background-color-lighter {
+  background-color: #644b4f;
+}
+
+.background-color-light {
+  background-color: #f2f2f2;
+}
+
+.background-color-footer {
+  background-color: #333333;
+}
+
+.text-color-light {
+  color: #fff;
+}
+
+.text-color-dark {
+  color: #000;
+}
+
+.section-width {
+  margin: 0 auto;
+  width: 60%;
+}
+
+.navigation-container {
+  display: flex;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-evenly;
+  margin: 0 auto;
+  width: 60%;
+  flex-wrap: nowrap;
+}
+
+.navigation-item {
+  padding: 20px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.navigation-item:hover {
+  transform: scale(1.2);
+  transition: transform 0.3s;
+  cursor: pointer;
+}
+
+/*hamburger menu for phone and tablet*/
+.hamburger-button-container {
+  height: 60px;
+  width: 60px;
+  margin-right: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+}
+/*hamburger menu for phone and tablet*/
+.hamburger-button-container img {
+  width: 120%;
+  height: 100%;
+}
+
+.background-container {
+  position: relative;
+  width: 100%;
+  height: calc(100vh - 60px);
+  overflow: hidden;
+  background-image: url("/images/scott-goodwill-y8Ngwq34_Ak-unsplash.jpg");
+  background-size: cover;
+  background-position: center 25%;
+}
+
+.hero-text {
+  position: absolute;
+  bottom: 5%;
+  right: 20%;
+  text-align: right;
+  color: white;
+  font-size: 6vw;
+  font-weight: bold;
+}
+
+.about-section-container {
+  display: flex;
+  gap: 20px;
+  padding: 40px 0px;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-image {
+  flex: 1;
+}
+
+.about-image img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  float: right;
+}
+
+.whatwedo-text-container {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.whatwedo-text-container h1 {
+  padding: 50px 0px 0px 0px;
+}
+
+.whatwedo-text-container p {
+  padding: 0px 0px 50px 0px;
+}
+
+.whatwedo-icons-text-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 0px 0px 50px 0px;
+}
+
+.whatwedo-icons-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.whatwedo-icons-text img {
+  width: 80px;
+  object-fit: contain;
+}
+
+.whatwedo-icons-text p {
+  font-weight: bold;
+  font-size: 24px;
+  margin-top: 12px;
+}
+
+.our-trips-gallery-container {
+  padding: 90px 0;
+  display: grid;
+  gap: 20px;
+  grid-template-rows: repeat(3, 1fr);
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.gallery-item {
+  display: grid;
+  place-items: center;
+}
+
+.gallery-item h1 {
+  text-align: center;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.where-to-go-container {
+  padding: 90px 0;
+  gap: 20px;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.where-to-go-h1 {
+  grid-area: 1/1/2/2;
+  text-align: left;
+}
+
+.where-to-go-text-and-button {
+  grid-area: 1/2/2/4;
+}
+
+.where-to-go-text-and-button button {
+  padding: 1rem 2rem;
+  border-radius: 5px;
+  border-style: none;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 30px;
+}
+
+.reviews-main-text {
+  text-align: center;
+  width: 50%;
+  margin: 0 auto;
+  padding: 50px 0px 80px 0px;
+}
+
+.reviews-container {
+  display: flex;
+  text-align: center;
+  gap: 120px;
+  padding-bottom: 80px;
+}
+
+.review-name {
+  font-weight: bold;
+  padding-top: 6px;
+}
+
+.review-photo img {
+  width: 7vw;
+  min-width: 120px;
+  height: 7vw;
+  min-height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.final-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  overflow: hidden;
+}
+
+.final-gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.footer-container {
+  padding: 40px 0px 30px 0px;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.footer-container a {
+  font-size: 15px;
+}
+
+.footer-container h6 {
+  margin-top: 10px;
+}
+
+.footer-link,
+.footer-link:visited {
+  color: #efa69d;
+}
+
+.footer-link:hover {
+  color: #e9877b;
+}
+
+/* PHONE */
+@media (max-width: 767.98px) {
+  .section-width {
+    width: 85%;
+  }
+
+  /* Hide navigation menu: */
+  .navigation-item {
+    display: none;
+  }
+
+  /* Proper text size: */
+  .hero-text {
+    right: 10%;
+    font-size: 9vw;
+  }
+
+  /* About section in column: */
+  .about-section-container {
+    flex-direction: column;
+  }
+
+  /*What we do - icon and text in column + gap*/
+  .whatwedo-icons-text-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  /*Icon size*/
+  .whatwedo-icons-text img {
+    width: 80px;
+  }
+
+  /*icons p text size*/
+  .whatwedo-icons-text p {
+    font-size: 26px;
+    margin-top: 10px;
+  }
+
+  /*h1 text size*/
+  h1 {
+    font-size: 38px;
+  }
+
+  /*gallery column grid setup*/
+  .our-trips-gallery-container {
+    grid-template-rows: 1fr;
+    grid-template-columns: none;
+    gap: 10px;
+  }
+
+  /*gallery text*/
+  .gallery-item p {
+    font-size: 26px;
+    padding: 0;
+    margin: 15px;
+  }
+
+  /*column layout*/
+  .where-to-go-container {
+    display: block;
+  }
+
+  /*column layout*/
+  .reviews-container {
+    flex-direction: column;
+    gap: 60px;
+  }
+
+  /*row width*/
+  .reviews-main-text {
+    width: 100%;
+  }
+
+  /*no columns*/
+  .final-gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    overflow: hidden;
+  }
+}
+
+/* TABLET */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .section-width {
+    width: 90%;
+  }
+
+  /* Hide navigation menu: */
+  .navigation-item {
+    display: none;
+  }
+
+  /* Proper text size: */
+  .hero-text {
+    right: 10%;
+    font-size: 9vw;
+  }
+
+  /*Icon size*/
+  .whatwedo-icons-text img {
+    width: 60px;
+  }
+
+  /*icons p text size*/
+  .whatwedo-icons-text p {
+    font-size: 30px;
+  }
+
+  /*what we do h1 position*/
+  .whatwedo-text-container h1 {
+    padding: 50px 0px 0px 0px;
+    margin: 0;
+  }
+
+  /*h1 text size*/
+  h1 {
+    font-size: 60px;
+  }
+
+  /* gallery gap between pictures*/
+  .our-trips-gallery-container {
+    gap: 10px;
+  }
+
+  /*gallery text*/
+  .gallery-item p {
+    font-size: 4.4rem;
+    line-height: 1.2;
+  }
+
+  /*h1 large text size - top correction. *be mindful with other languages.*/
+  .where-to-go-h1 {
+    position: relative;
+    top: -30px;
+  }
+
+  /*smaller padding between main text and reviewers icons */
+  .reviews-main-text {
+    padding: 50px 0px 30px 0px;
+  }
+
+  /*larger reviewer icons*/
+  .review-photo img {
+    min-width: 150px;
+    min-height: 150px;
+  }
+
+  /*row width*/
+  .reviews-main-text {
+    width: 70%;
+  }
+
+  /*more picture. better but I dont like it really :)*/
+  .final-gallery img {
+    width: 120%;
+  }
+}
+
+/* PC */
+@media (min-width: 992px) {
+  /* Hide hamburger menu: */
+  .hamburger-button-container {
+    display: none;
+  }
+
+  /*on larger resolutions*/
+  .about-image img {
+    max-width: 500px;
+  }
+}
